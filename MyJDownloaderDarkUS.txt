@@ -1,0 +1,166 @@
+// ==UserScript==
+// @name         MyJDownloader Dark Theme
+// @namespace    local
+// @description  Black theme for MyJD
+// @version      1.1
+// @match        https://my.jdownloader.org/*
+// @grant        GM_addStyle
+// ==/UserScript==
+
+(function () {
+  'use strict';
+
+  GM_addStyle(`
+
+    :root{
+      color-scheme: dark !important;
+    }
+
+    html, body {
+      background:#000 !important;
+      color:#e8e8e8 !important;
+      text-shadow: none !important;
+    }
+
+    /* GŁÓWNY kontener */
+    #gwtContent {
+      background:#000 !important;
+      color:#e8e8e8 !important;
+      text-shadow: none !important;
+    }
+
+    /* wszystko wewnątrz */
+    #gwtContent * {
+      color:#e8e8e8 !important;
+      border-color:#2a2a2a !important;
+    }
+
+    /* jasne panele / widgety */
+    #gwtContent div,
+    #gwtContent td,
+    #gwtContent th,
+    #gwtContent table {
+      background:#111 !important;
+    }
+
+    /* naprzemienne wiersze */
+    #gwtContent tr:nth-child(even) {
+      background:#151515 !important;
+    }
+
+    #gwtContent tr:hover {
+      background:#202020 !important;
+    }
+
+    /* inputy */
+    #gwtContent input,
+    #gwtContent textarea,
+    #gwtContent select,
+    #gwtContent button {
+      background:#1a1a1a !important;
+      color:#eee !important;
+      border:1px solid #333 !important;
+    }
+
+    /* linki */
+    #gwtContent a
+    {
+      color:#62a8ff !important;
+    }
+
+    /* jeśli GWT ustawia inline white */
+    #gwtContent [style*="background: white"],
+    #gwtContent [style*="background-color: white"],
+    #gwtContent [style*="#fff"],
+    #gwtContent [style*="rgb(255"] {
+      background:#111 !important;
+      color:#eee !important;
+    }
+
+#gwtCaptchasWaitingContainer #gwtCaptchasWaiting {
+  background-color: #000 !important;
+  border-color: #2a2a2a !important;
+}
+
+#dropDownMenu,
+#gwtDropDownContent {
+  background-color: #000 !important;
+  background-image: none !important;
+}
+
+/* tekst w menu */
+#dropDownMenu *,
+#gwtDropDownContent * {
+  color: #fff !important;
+}
+
+/* typowe elementy GWT */
+#dropDownMenu td,
+#dropDownMenu span,
+#dropDownMenu div,
+#dropDownMenu a,
+#gwtDropDownContent td,
+#gwtDropDownContent span,
+#gwtDropDownContent div,
+#gwtDropDownContent a {
+  color: #fff !important;
+}
+
+/* tylko pojedyncze elementy menu */
+#gwt-MenuItem:hover {
+  background: #1b1b1b !important;
+  color: #fff !important;
+}
+
+#dropDownMenu td:hover {
+  background: #1b1b1b !important;
+}
+
+.gwt-PopupPanel * {
+    color: #ecaf09 !important;
+}
+
+.GHS0TFHLI, .GHS0TFHDY {
+    background: #1b1b1b !important;
+    background-image: none !important;
+    }
+
+.gwt-Button {
+color: #fff !important;
+}
+
+.gwt-PopupPanel h1 {
+color: #ecaf09 !important;
+}
+
+.GHS0TFHDY .item-selected {
+color: #000 !important;
+background-color: #ecaf09 !important;
+}
+.dropDownButton:hover, .dropDownMenu a {
+background-image: none !important;
+background-color: #ecaf09 !important;
+color: #ecaf09 !important;
+}
+.dashboardContainer .services li {
+background-color: #ecaf09 !important;
+}
+
+.bg-gray-50, .bg-gray-100 {
+background-color: #1b1b1b !important;
+}
+
+.bg-yellow-300, .bg-gray-200 {
+background-color: #000 !important;
+}
+
+#loginContainer #main {
+color: #ecaf09 !important;
+background: none !important;
+}
+
+#loginContainer .contentItem {
+background-color: #1b1b1b !important;
+}
+  `);
+})();
